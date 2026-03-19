@@ -1,0 +1,16 @@
+location,total_revenue,avg_rating,orders
+Montana,5784.0,3.82,96
+Illinois,5617.0,3.64,92
+California,5605.0,3.83,95
+Idaho,5587.0,3.79,93
+Nevada,5514.0,3.72,87
+Alabama,5261.0,3.78,89
+New York,5257.0,3.76,87
+North Dakota,5220.0,3.75,83
+West Virginia,5174.0,3.59,81
+Nebraska,5172.0,3.73,87
+New Mexico,5014.0,3.73,81
+Minnesota,4977.0,3.75,88
+Pennsylvania,4926.0,3.78,74
+Mississippi,4883.0,3.76,80
+Alaska,4867.0,3.8,72

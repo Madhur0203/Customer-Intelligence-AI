@@ -1,0 +1,7 @@
+shipping_type,orders,avg_order_value,total_revenue
+2-Day Shipping,627,60.73,38080.0
+Express,646,60.48,39067.0
+Free Shipping,675,60.41,40777.0
+Store Pickup,650,59.89,38931.0
+Next Day Air,648,58.63,37993.0
+Standard,654,58.46,38233.0

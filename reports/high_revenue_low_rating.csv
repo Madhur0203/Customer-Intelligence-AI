@@ -1,0 +1,12 @@
+item_purchased,category,total_revenue,avg_rating,orders
+Blouse,Clothing,10410.0,3.68,171
+Shirt,Clothing,10332.0,3.62,169
+Dress,Clothing,10320.0,3.75,166
+Pants,Clothing,10090.0,3.72,171
+Jewelry,Accessories,10010.0,3.76,171
+Sunglasses,Accessories,9649.0,3.75,161
+Belt,Accessories,9635.0,3.76,161
+Scarf,Accessories,9561.0,3.71,157
+Sweater,Clothing,9462.0,3.76,164
+Shorts,Clothing,9433.0,3.71,157
+Skirt,Clothing,9402.0,3.78,158
