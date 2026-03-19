@@ -1,124 +1,265 @@
-# Customer Intelligence AI
+# 🚀 Customer Intelligence AI  
+### AI-Powered Customer Analytics & Decision Intelligence Platform
 
-Customer Intelligence AI is an end-to-end analytics project built from the uploaded `customer_shopping_behavior.csv` dataset. It follows a real analyst workflow:
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
+![SQL](https://img.shields.io/badge/SQL-Analytics-green)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-purple)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+![Status](https://img.shields.io/badge/Project-Active-success)
 
-1. clean and enrich the raw data in Python,
-2. load the final dataset into SQL,
-3. answer business questions with SQL queries,
-4. generate executive-style insights,
-5. explore the results in a dashboard app.
+---
 
-## Project Stack
+## 🌐 Live Application
 
-- **Python**: pandas, NumPy
-- **SQL**: SQLite
-- **Dashboard**: Streamlit
-- **AI-style Insights**: rule-based narrative generator ready to be upgraded to OpenAI or another LLM
+👉 https://customer-intelligence-ai-mg.streamlit.app/
 
-## Dataset
+---
 
-- Source file used: `data/raw/customer_shopping_behavior.csv`
-- Rows: **3,900**
-- Original columns: **18**
+## 🧠 Overview
 
-## Project Structure
+Customer Intelligence AI is an **AI-powered analytics platform** that transforms raw retail customer data into actionable business insights.
+
+The system simulates a real-world data analytics workflow used in organizations, combining:
+
+- Data preprocessing
+- SQL-based business analytics
+- AI-driven insight generation
+- Interactive dashboards
+
+It acts as a **decision intelligence system** that helps businesses understand customer behavior, revenue patterns, and performance metrics.
+
+---
+
+# 🏗️ System Architecture
 
 ```text
+                +--------------------------+
+                |   Raw Dataset (CSV)      |
+                +------------+-------------+
+                             |
+                             v
+                +--------------------------+
+                | Data Cleaning Engine     |
+                | Missing values handling  |
+                | Column normalization     |
+                +------------+-------------+
+                             |
+                             v
+                +--------------------------+
+                | Feature Engineering      |
+                | Age groups               |
+                | Behavioral metrics       |
+                +------------+-------------+
+                             |
+                             v
+                +--------------------------+
+                | SQLite Database          |
+                | Structured storage       |
+                +------------+-------------+
+                             |
+                             v
+                +--------------------------+
+                | SQL Analytics Engine     |
+                | KPI generation           |
+                | Segmentation             |
+                +------------+-------------+
+                             |
+                             v
+                +--------------------------+
+                | AI Insight Engine        |
+                | Business explanations    |
+                +------------+-------------+
+                             |
+                             v
+                +--------------------------+
+
+Dataset
+  ↓
+Data Cleaning
+  ↓
+Feature Engineering
+  ↓
+Database Storage
+  ↓
+SQL Analysis
+  ↓
+AI Insight Generation
+  ↓
+Interactive Dashboard
+
+📊 Key Features
+🔹 End-to-End Analytics Pipeline
+
+Raw data → processed → insights → dashboard
+
+Simulates real enterprise workflow
+
+🔹 Data Cleaning & Preparation
+
+Missing value handling
+
+Column normalization
+
+Data transformation
+
+🔹 Feature Engineering
+
+Age-based segmentation
+
+Behavioral classification
+
+Purchase pattern analysis
+
+🔹 SQL-Based Business Insights
+
+Revenue analysis
+
+Customer segmentation
+
+Product performance
+
+Subscription impact
+
+Discount analysis
+🔹 AI Insight Generation
+
+Automatically generates business explanations such as:
+
+Subscribers contribute higher revenue and average spend,
+indicating stronger long-term customer value.
+🔹 Interactive Dashboard
+
+Includes:
+
+KPI cards
+
+Revenue analysis charts
+
+Customer segmentation visuals
+
+Product insights
+
+Dynamic filtering
+
+🔹 Anomaly Detection (Basic)
+
+Statistical pattern observation
+
+Outlier identification (data-driven insights)
+
+📈 Example Insights
+
+Subscribers generate higher revenue
+
+Loyal customers drive business growth
+
+Discount-heavy products may reduce margins
+
+Age groups show distinct purchase behavior
+
+Shipping methods impact spending patterns
+
+🖥️ Dashboard Screenshots
+Example:
+assets/dashboard_kpi.png
+assets/dashboard_segments.png
+assets/dashboard_products.png
+⚙️ Technology Stack
+Backend & Processing
+
+Python
+
+Pandas
+
+NumPy
+
+Database
+
+SQLite
+
+SQL
+
+Visualization
+
+Streamlit
+
+Plotly / Matplotlib
+
+AI Layer
+
+Rule-based insight engine
+
+📁 Project Structure:
 customer-intelligence-ai/
-├── app/
-│   └── streamlit_app.py
-├── data/
-│   ├── raw/
-│   │   └── customer_shopping_behavior.csv
-│   └── processed/
-│       ├── customer_shopping_behavior_cleaned.csv
-│       └── customer_intelligence.db
-├── notebooks/
-│   └── customer_intelligence_analysis.ipynb
-├── reports/
-│   ├── executive_summary.md
-│   ├── ai_insight_report.md
-│   └── *.csv query outputs
-├── sql/
-│   ├── schema.sql
-│   └── analysis_queries.sql
-├── src/
-│   ├── data_prep.py
-│   ├── load_to_sqlite.py
-│   ├── ai_insights.py
-│   └── run_pipeline.py
-├── README.md
+│
+├── app/                  # Streamlit dashboard
+├── src/                  # Data processing & AI logic
+├── data/                 # Raw & processed data
+├── sql/                  # SQL queries
+├── notebooks/            # Jupyter analysis
+├── reports/              # Output reports
+├── assets/               # Screenshots
 ├── requirements.txt
-└── .gitignore
-```
+└── README.md
 
-## Business Questions Answered
-
-This project includes SQL queries for:
-
-- overall KPI summary
-- revenue by gender
-- revenue by age group
-- top categories by revenue
-- top products by rating
-- subscription impact
-- shipping value analysis
-- high-revenue but low-rating product watchlist
-- discount sensitivity by category
-- state/location opportunity analysis
-- customer segment distribution
-- seasonal performance by category
-
-## Data Preparation Logic
-
-The pipeline performs the following transformations:
-
-- standardizes column names to SQL-friendly format
-- fills missing `review_rating` values using the median rating within each category
-- converts purchase frequency text into day-based numerical values
-- creates `age_group`
-- creates `customer_segment`
-- creates subscriber, discount, and promo flags
-- estimates annual spend based on purchase frequency and order value
-- removes the redundant `promo_code_used` column after turning it into a flag
-
-## Quick Start
-
-### 1. Install dependencies
-
-```bash
+🚀 Installation
+Clone Repository
+git clone https://github.com/Madhur0203/customer-intelligence-ai.git
+cd customer-intelligence-ai
+Setup Environment
+python -m venv venv
+venv\Scripts\activate
 pip install -r requirements.txt
-```
-
-### 2. Re-run the full pipeline
-
-```bash
-cd src
-python run_pipeline.py
-```
-
-### 3. Launch the dashboard
-
-```bash
+Run Pipeline
+python src/run_pipeline.py
+Generate Insights
+python src/ai_insights.py
+Run Dashboard
 streamlit run app/streamlit_app.py
-```
+🌐 Deployment
 
-## Key Output Files
+Deployed on:
 
-- `data/processed/customer_shopping_behavior_cleaned.csv` → final cleaned dataset
-- `data/processed/customer_intelligence.db` → SQLite database
-- `sql/analysis_queries.sql` → business SQL analysis
-- `reports/executive_summary.md` → concise stakeholder summary
-- `reports/ai_insight_report.md` → AI-style narrative findings
+Streamlit Community Cloud
 
-## Example Interview Pitch
+Live URL:
 
-> I built an end-to-end retail customer intelligence project using Python, SQL, and an AI-style insight layer. I cleaned raw customer shopping data, engineered business features, loaded the data into SQLite, wrote stakeholder-focused SQL queries, and built an interactive dashboard for exploration and decision support.
+👉 https://customer-intelligence-ai-mg.streamlit.app/
 
-## Future Upgrades
+🚀 Future Roadmap
 
-- connect to PostgreSQL or Snowflake
-- replace rule-based insights with GPT or another LLM
-- add churn prediction
-- add customer lifetime value modeling
-- deploy the dashboard to Streamlit Cloud or Render
+Natural language query ("Ask your data")
+
+Advanced anomaly detection (ML models)
+
+Real-time data pipeline
+
+Cloud integration (AWS / Snowflake)
+
+Predictive analytics
+
+LLM-powered insights
+
+👨‍💻 Author
+
+Madhur Gattani
+MS Information Systems
+Pace University
+
+📜 License
+
+This project is licensed under the MIT License.
+
+⭐ Support
+
+If you found this useful:
+
+⭐ Star the repo
+
+🍴 Fork it
+
+📢 Share it
+                | Streamlit Dashboard      |
+                | Charts + KPIs + Filters  |
+                +--------------------------+
